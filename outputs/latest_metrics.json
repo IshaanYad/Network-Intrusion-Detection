@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-11-27",
-  "generated_at": "2026-11-27T22:21:20.584585+05:30",
+  "run_date": "2026-11-28",
+  "generated_at": "2026-11-28T21:12:42.950377+05:30",
   "report_timezone": "Asia/Kolkata",
-  "report_path": "reports/daily/2026-11-27.md",
+  "report_path": "reports/daily/2026-11-28.md",
   "dataset_path": "data/cybersecurity.csv",
   "dataset_rows": 10000,
   "attack_rate": 0.04,
