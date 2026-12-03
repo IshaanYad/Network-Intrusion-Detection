@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-02",
-  "generated_at": "2026-12-02T08:40:27.198733+05:30",
+  "run_date": "2026-12-03",
+  "generated_at": "2026-12-03T13:25:09.434266+05:30",
   "report_timezone": "Asia/Kolkata",
-  "report_path": "reports/daily/2026-12-02.md",
+  "report_path": "reports/daily/2026-12-03.md",
   "model": "RandomForestClassifier",
   "status": "ok"
 }
